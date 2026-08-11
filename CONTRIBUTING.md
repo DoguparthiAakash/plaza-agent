@@ -1,3 +1,8 @@
-# plaza-agent - CONTRIBUTING.md
+# Contributing
 
-Placeholder for CONTRIBUTING.md.
+We welcome contributions to PlazaVM!
+
+## Process
+1. Fork the repo.
+2. Create a branch.
+3. Submit a PR.
